@@ -1,0 +1,25 @@
+button{
+    border:none;
+    border-radius: 5px;
+    margin:8px;
+    padding:10px;
+}
+button[data-type="primary"]{
+    background-color: rgb(54, 105, 131);
+    color:white;
+    height: 40px;
+    width:80px;
+}
+button[data-type="secondary"]{
+    background-color: rgb(115, 132, 140);
+    color:white;
+    height: 40px;
+    width:80px;
+    
+}
+button[data-type="danger"]{
+    background-color: rgb(201, 57, 57);
+    color:white;
+    height: 40px;
+    width:80px;
+}

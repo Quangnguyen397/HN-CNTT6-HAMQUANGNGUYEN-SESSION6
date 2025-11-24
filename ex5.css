@@ -1,0 +1,13 @@
+div{
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(238, 244, 246);
+}
+.div1:hover {
+    background-color: rgb(180, 220, 240);
+}
+.div1{
+    border-radius: 10px;
+    background-color: rgb(240, 219, 117);
+
+}

@@ -1,0 +1,13 @@
+*{
+    margin:0;
+    padding:0;
+}
+.title{
+    color: rgb(54, 105, 131);
+}
+.suptitle{
+    color:rgb(31, 126, 173);
+}
+.p{
+    background:rgb(245, 231, 163);
+}

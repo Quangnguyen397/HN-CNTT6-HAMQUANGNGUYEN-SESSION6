@@ -1,0 +1,54 @@
+div{
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(238, 244, 246);
+    border-radius: 10px;
+    width: 200px;
+    height: auto;
+}
+#name{
+    border-color:  rgb(78, 174, 223);
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 10px;
+    width: 150px;
+    height: auto;
+}
+#email{
+    border-color:  rgb(78, 174, 223);
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 10px;
+    width: 150px;
+    height: auto;
+}
+#password{
+    border-color:  rgb(78, 174, 223);
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 8px;
+    padding: 5px;
+    margin-top: 10px;
+    width: 150px;
+    height: auto;
+}
+
+input:focus{
+    outline: none;
+    box-shadow: 0 0 5px rgb(68, 72, 74);
+    border-color: rgb(3, 31, 46);
+}
+
+button{
+    background-color: rgb(78, 174, 223);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}

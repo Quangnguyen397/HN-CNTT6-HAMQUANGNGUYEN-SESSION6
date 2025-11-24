@@ -1,0 +1,32 @@
+ul{
+    list-style:none;
+
+}
+div{
+    background-color: rgb(238, 244, 246);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 400px;
+    height: auto;
+}
+img{
+    width:60px;
+    height:60px;
+}
+.post {
+    margin:8px 0;
+    font-size:18px;
+    background-color:rgb(217, 234, 242);
+    padding:10px;
+    border-radius:5px;
+    height:auto;
+    width:auto;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.post:hover {
+    background-color:rgb(240, 219, 117);
+}
